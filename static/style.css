@@ -1,0 +1,34 @@
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 20px; }
+header { display: flex; align-items: center; gap: 20px; border-bottom: 1px solid #334155; padding-bottom: 15px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 1.4em; }
+.score { font-size: 1.8em; font-weight: bold; padding: 4px 14px; border-radius: 8px; }
+.score.ok { background: #16a34a; }
+.score.warn { background: #ca8a04; }
+.score.danger { background: #dc2626; }
+.badge { padding: 4px 12px; border-radius: 12px; font-weight: bold; font-size: 0.8em; margin-left: 10px; }
+.badge.normal { background: #16a34a; }
+.badge.medium { background: #ca8a04; }
+.badge.high { background: #ea580c; }
+.badge.critical { background: #dc2626; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 20px 0; }
+.sensor-card { background: #1e293b; padding: 15px; border-radius: 8px; border-left: 4px solid #16a34a; }
+.sensor-card.danger { border-left-color: #dc2626; background: #2d1b1b; }
+.label { font-size: 0.8em; color: #94a3b8; }
+.value { font-size: 1.5em; font-weight: bold; }
+.alert { background: #1e293b; padding: 15px; border-radius: 8px; margin: 10px 0; border-left: 4px solid #ca8a04; }
+.alert.medium { border-left-color: #ca8a04; }
+.alert.high { border-left-color: #ea580c; }
+.alert.critical { border-left-color: #dc2626; }
+.sop { background: #0f172a; padding: 10px; margin: 10px 0; border-radius: 6px; font-size: 0.9em; }
+.wa-msg { background: #075e54; padding: 12px; border-radius: 8px; margin: 8px 0; }
+.wa-meta { font-size: 0.75em; color: #a7f3d0; margin-bottom: 5px; }
+button { background: #334155; color: #e2e8f0; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; margin: 4px; font-size: 0.9em; }
+button:hover { background: #475569; }
+section { margin: 25px 0; }
+h2 { font-size: 1.1em; color: #94a3b8; }
+.impact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.impact-card { background: #1e293b; padding: 15px; border-radius: 8px; }
+.impact-card.before { border-left: 4px solid #dc2626; }
+.impact-card.after { border-left: 4px solid #16a34a; }
+.impact-card h3 { margin-top: 0; }
+.impact-card ul { padding-left: 20px; }
