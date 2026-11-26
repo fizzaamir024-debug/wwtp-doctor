@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WWTP Digital Doctor</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>💧 WWTP Digital Doctor</h1>
+    <p id="plant-name">Loading...</p>
+    <div>
+      <span id="health-score" class="score">100</span>
+      <span id="status-badge" class="badge normal">NORMAL</span>
+    </div>
+  </header>
+
+  <section id="sensor-grid" class="grid"></section>
+
+  <section>
+    <h2>⚠️ Active Alerts</h2>
+    <div id="alerts-list">No alerts. Plant operating normally.</div>
+  </section>
+
+  <section>
+    <h2>📱 Operator Notifications (WhatsApp Simulation)</h2>
+    <div id="whatsapp-list"><em>No messages sent.</em></div>
+  </section>
+
+  <section id="impact">
+    <h2>📊 Why This Matters</h2>
+    <div class="impact-grid">
+      <div class="impact-card before">
+        <h3>❌ Without Platform</h3>
+        <ul>
+          <li>Operator notices failure <strong>after</strong> plant stops</li>
+          <li>Untreated water bypasses into drains</li>
+          <li>Regulatory fine + environmental damage</li>
+          <li>Days of downtime</li>
+        </ul>
+      </div>
+      <div class="impact-card after">
+        <h3>✅ With Platform</h3>
+        <ul>
+          <li>Alert at 2.5 bar — <strong>before</strong> failure</li>
+          <li>SOP guides operator to fix it</li>
+          <li>Plant stays online</li>
+          <li>Compliance log auto-generated</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>🎮 Demo Controls</h2>
+    <button onclick="simulate('normal')">✅ Normal</button>
+    <button onclick="simulate('membrane')">🧪 Membrane Fouling</button>
+    <button onclick="simulate('ph')">⚗️ pH Drop</button>
+    <button onclick="simulate('pump')">🔌 Pump Failure</button>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
